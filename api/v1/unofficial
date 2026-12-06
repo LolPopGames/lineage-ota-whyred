@@ -1,6 +1,21 @@
 {
     "response": [
         {
+            "incremental": "20261206",
+            "api_level": "30",
+            "url": "https://github.com/LolPopGames/lineage-ota-whyred/releases/download/2026.12.06-11.16/lineage-rev-18.1-20261206-UNOFFICIAL-whyred-signed.zip",
+            "timestamp": 1796548577,
+            "md5sum": "5dfa708ca5932eb01ea34988c711a26a",
+            "changes": "https://github.com/LolPopGames/lineage-ota-whyred/releases/tag/2026.12.06-11.16",
+            "channel": "unofficial",
+            "filename": "lineage-rev-18.1-20261206-UNOFFICIAL-whyred-signed.zip",
+            "romtype": "unofficial",
+            "datetime": 1796548577,
+            "version": "18.1",
+            "id": "dc8a072150425f634907b56f8ae7a35ec651e914ab67107a62abdc4b0bc3d687",
+            "size": 840422116
+        },
+        {
             "incremental": "20261105",
             "api_level": "30",
             "url": "https://github.com/LolPopGames/lineage-ota-whyred/releases/download/2026.11.05-19.13/lineage-rev-18.1-20261105-UNOFFICIAL-whyred-signed.zip",
